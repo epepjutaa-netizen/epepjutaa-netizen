@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Halo,%20Saya%20putrapratama!&fontSize=35)
+![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Halo,%20Saya%20putra%20pratama!&fontSize=35)
 
 # 👋 Halo, Selamat Datang di Profil Saya!
 
